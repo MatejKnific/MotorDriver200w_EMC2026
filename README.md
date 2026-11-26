@@ -1,6 +1,7 @@
 
 # MotorDriver200w_EMC2026
-200w Motor driver  for EMC2026 competition
+200 W three-phase brushless motor drive
+Third place, Electronics Design for EMC 2026. I selected components, drew the schematics and laid out the motor-drive PCB. Preliminary EMC measurements guided changes to the circuit before measurements at the accredited SIQ laboratory.
 
 https://lpvo.fe.uni-lj.si/izobrazevanje/seminarji/nacrtovanje-elektronike-za-emc-2026/
 
